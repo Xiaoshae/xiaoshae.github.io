@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 475 428" width="475" height="428" font-family="'Segoe UI','Microsoft YaHei',-apple-system,'PingFang SC','Noto Sans CJK SC',sans-serif" font-size="14" fill="#000" text-anchor="middle">
+  <rect width="475" height="428" fill="#fff"/>
+  <g stroke="#515252" stroke-width="1.2" fill="#eef2f7">
+    <!-- Outer Ethernet header 展开 -->
+    <rect x="2.5" y="24.5" width="45" height="37"/>
+    <rect x="47.5" y="24.5" width="49" height="37"/>
+    <rect x="96.5" y="24.5" width="64" height="37"/>
+    <rect x="160.5" y="24.5" width="68" height="37"/>
+    <!-- Outer IP header 展开 -->
+    <rect x="85.5" y="99.5" width="38" height="38"/>
+    <rect x="123.5" y="99.5" width="64" height="38"/>
+    <rect x="187.5" y="99.5" width="38" height="38"/>
+    <rect x="225.5" y="99.5" width="48" height="38"/>
+    <rect x="273.5" y="99.5" width="49" height="38"/>
+    <!-- VXLAN 封装帧 -->
+    <rect x="2.5" y="195.5" width="75" height="57"/>
+    <rect x="77.5" y="195.5" width="57" height="57"/>
+    <rect x="134.5" y="195.5" width="75" height="57" fill="#c8d6e6"/>
+    <rect x="209.5" y="195.5" width="68" height="57" fill="#7395bf"/>
+    <rect x="277.5" y="195.5" width="76" height="57" fill="#fff"/>
+    <rect x="353.5" y="195.5" width="56" height="57" fill="#fff"/>
+    <rect x="409.5" y="195.5" width="64" height="57" fill="#fff"/>
+    <!-- VXLAN header 展开 -->
+    <rect x="147.5" y="290.5" width="102" height="37" fill="#7395bf"/>
+    <rect x="249.5" y="290.5" width="75" height="37" fill="#7395bf"/>
+    <rect x="324.5" y="290.5" width="38" height="37" fill="#7395bf"/>
+    <rect x="362.5" y="290.5" width="79" height="37" fill="#7395bf"/>
+    <!-- Outer UDP header 展开 -->
+    <rect x="2.5" y="365.5" width="57" height="37" fill="#c8d6e6"/>
+    <rect x="59.5" y="365.5" width="101" height="37" fill="#c8d6e6"/>
+    <rect x="160.5" y="365.5" width="57" height="37" fill="#c8d6e6"/>
+    <rect x="217.5" y="365.5" width="86" height="37" fill="#c8d6e6"/>
+  </g>
+  <!-- 分组虚线 -->
+  <g stroke="#515252" stroke-width="1.2" fill="none">
+    <path stroke-dasharray="8 4" d="M2 184.5H474"/>
+    <path stroke-dasharray="2 3" d="M2.5 178V193M277.5 178V193M473.5 178V193"/>
+  </g>
+  <!-- 箭头 -->
+  <g stroke="#3a3a3a" stroke-width="1.3" fill="#3a3a3a">
+    <path d="M40.3 74V195M105.3 149V195M247.3 252V281M142.3 253V356" fill="none"/>
+    <path d="M40 65L37 75H43ZM105 140L102 150H108ZM247 290L244 280H250ZM142 365L139 355H145Z" stroke="none"/>
+  </g>
+  <g lengthAdjust="spacingAndGlyphs">
+    <!-- 第一行位宽 -->
+    <text x="24.5" y="19" textLength="41.2">48 bits</text>
+    <text x="71.5" y="19" textLength="41.2">48 bits</text>
+    <text x="128" y="19" textLength="41.2">32 bits</text>
+    <text x="194" y="19" textLength="41.2">16 bits</text>
+    <!-- 第一行字段 -->
+    <text x="24.5" y="39" textLength="30">MAC</text><text x="24.5" y="56" textLength="18.5">DA</text>
+    <text x="71.5" y="39" textLength="30">MAC</text><text x="71.5" y="56" textLength="16.5">SA</text>
+    <text x="128" y="39" textLength="43.8">802.1Q</text><text x="128" y="56" textLength="21.1">Tag</text>
+    <text x="194" y="39" textLength="51.9">Ethernet</text><text x="194" y="56" textLength="28.9">Type</text>
+    <!-- 第二行位宽 -->
+    <text x="104" y="94" textLength="41.2">72 bits</text>
+    <text x="155" y="94" textLength="33.7">8 bits</text>
+    <text x="206" y="94" textLength="41.2">16 bits</text>
+    <text x="249" y="94" textLength="41.2">32 bits</text>
+    <text x="297.5" y="94" textLength="41.2">32 bits</text>
+    <!-- 第二行字段 -->
+    <text x="104" y="123" textLength="16">......</text>
+    <text x="155" y="123" textLength="51.9">Protocol</text>
+    <text x="206" y="123" textLength="16">......</text>
+    <text x="249" y="123" textLength="31.9">IP SA</text>
+    <text x="297.5" y="123" textLength="33.9">IP DA</text>
+    <!-- 分组标签 -->
+    <text x="147" y="180" textLength="75.4">VXLAN封装</text>
+    <text x="372.5" y="180" textLength="56">原始报文</text>
+    <!-- 中央帧 -->
+    <text x="39.5" y="211" textLength="35.4">Outer</text><text x="39.5" y="228" textLength="51.9">Ethernet</text><text x="39.5" y="245" textLength="42.8">header</text>
+    <text x="105.5" y="211" textLength="35.4">Outer</text><text x="105.5" y="228" textLength="11.6">IP</text><text x="105.5" y="245" textLength="42.8">header</text>
+    <text x="171.5" y="211" textLength="35.4">Outer</text><text x="171.5" y="228" textLength="27.3">UDP</text><text x="171.5" y="245" textLength="42.8">header</text>
+    <text x="243" y="220" textLength="43.5">VXLAN</text><text x="243" y="237" textLength="42.8">header</text>
+    <text x="315" y="211" textLength="31.8">Inner</text><text x="315" y="228" textLength="51.9">Ethernet</text><text x="315" y="245" textLength="42.8">header</text>
+    <text x="381" y="211" textLength="31.8">Inner</text><text x="381" y="228" textLength="11.6">IP</text><text x="381" y="245" textLength="42.8">header</text>
+    <text x="441" y="228" textLength="48.2">Payload</text>
+    <!-- VXLAN header -->
+    <text x="198" y="304" textLength="78.8">VXLAN Flags</text><text x="198" y="320" textLength="68.8">(00001000)</text>
+    <text x="286.5" y="313" textLength="55.7">Reserved</text>
+    <text x="343" y="313" textLength="22.9">VNI</text>
+    <text x="401.5" y="313" textLength="55.7">Reserved</text>
+    <text x="198" y="341" textLength="33.7">8 bits</text>
+    <text x="286.5" y="341" textLength="41.2">24 bits</text>
+    <text x="343" y="341" textLength="41.2">24 bits</text>
+    <text x="401.5" y="341" textLength="33.7">8 bits</text>
+    <!-- Outer UDP header -->
+    <text x="30.5" y="380" textLength="42.2">Source</text><text x="30.5" y="397" textLength="25.1">Port</text>
+    <text x="109.5" y="380" textLength="53">DestPort</text><text x="109.5" y="397" textLength="80.9">(VXLAN Port)</text>
+    <text x="188.5" y="380" textLength="27.3">UDP</text><text x="188.5" y="397" textLength="42.7">Length</text>
+    <text x="260" y="380" textLength="27.3">UDP</text><text x="260" y="397" textLength="63.3">Checksum</text>
+    <text x="30.5" y="416" textLength="41.2">16 bits</text>
+    <text x="109.5" y="416" textLength="41.2">16 bits</text>
+    <text x="188.5" y="416" textLength="41.2">16 bits</text>
+    <text x="260" y="416" textLength="41.2">16 bits</text>
+  </g>
+</svg>
