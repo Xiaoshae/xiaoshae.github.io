@@ -941,10 +941,12 @@ dd {
     color:#999;
     text-decoration:none
 }
-.gh-card .line2 a:hover,
-.gh-card .line2 .gh-link {
+.gh-card .line2 a:hover {
     color:#2e8b57;
     text-decoration:underline
+}
+.gh-card .line2 .gh-link {
+    color:#2e8b57
 }
 
 @media only screen and (min-width: 900px) {
