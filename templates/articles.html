@@ -2,7 +2,7 @@
 
 {% block content %}
 {% set posts_section = get_section(path="_index.md") %}
-<div id="articles-zh">
+<div id="articles-zh" class="list-page">
   <h1>文章</h1>
   <ul class="posts noList">
     {% for post in posts_section.pages %}

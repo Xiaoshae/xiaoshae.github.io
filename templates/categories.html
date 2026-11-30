@@ -16,7 +16,8 @@
     {% endif %}
   {% endfor %}
 {% endfor %}
-<div id="archives">
+<div id="archives" class="list-page">
+  <h1>分类</h1>
 {% for name in order | split(pat=",") %}
   {% if name != "" %}
     {% for term in taxo.items %}

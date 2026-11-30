@@ -836,15 +836,6 @@ dd {
 .pagination .previous {
     float:right
 }
-.posts li:before {
-    content:"";
-    position:absolute;
-    bottom:-2rem;
-    left:0;
-    background:#e6e6e6;
-    height:2px;
-    width:60px
-}
 .posts li a {
     text-decoration:none
 }
@@ -859,6 +850,56 @@ dd {
 }
 .posts li h3 {
     margin:0 0 .5em
+}
+
+/* 列表页（文章 / 速查手册 / 分类）：日期列 + 标题列，基线对齐 */
+.list-page ul.posts {
+    padding-left:0;
+    margin:0
+}
+.list-page .posts > li,
+.list-page .archive-item {
+    display:grid;
+    grid-template-columns:max-content 1fr;
+    align-items:baseline;
+    column-gap:8px;
+    padding:2px 0;
+    font-size:15px;
+    line-height:1.5
+}
+.list-page .posts > li .date,
+.list-page .archive-item .date {
+    grid-column:1;
+    padding-left:12px;
+    font-family:inherit;
+    font-weight:400;
+    font-size:14px
+}
+.list-page .posts > li a,
+.list-page .archive-item a {
+    grid-column:2
+}
+/* 分类页：分类名上下留白 */
+.list-page .archive-group {
+    margin:0
+}
+.list-page .category-head {
+    margin:14px 0 4px
+}
+.list-page .archive-group:first-of-type .category-head {
+    margin-top:0
+}
+@media (max-width: 767px) {
+    .list-page .posts > li,
+    .list-page .archive-item {
+        grid-template-columns:1fr
+    }
+    .list-page .posts > li .date,
+    .list-page .archive-item .date,
+    .list-page .posts > li a,
+    .list-page .archive-item a {
+        grid-column:1
+    }
 }
 
 @media only screen and (min-width: 900px) {
