@@ -5,7 +5,7 @@
     <title>{% if page is defined %}{{ page.title }}{% elif section is defined %}{{ section.title }}{% elif term is defined %}{{ term.name }} - {{ config.title }}{% elif taxonomy is defined %}分类 - {{ config.title }}{% else %}页面未找到{% endif %}</title>
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/assets/img/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="{{ get_url(path='assets/img/favicon.svg', cachebust=true) | replace(from=config.base_url, to='') }}">
 
     <!-- Come and get me RSS readers -->
     <link rel="alternate" type="application/rss+xml" title="{{ config.title }}" href="{{ config.base_url }}/feed.xml" />
