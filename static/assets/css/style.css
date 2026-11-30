@@ -902,6 +902,51 @@ dd {
     }
 }
 
+/* 关于页：GitHub 资料卡，头像 + 两行 */
+.gh-card {
+    display:flex;
+    align-items:center;
+    gap:14px;
+    margin:24px 0 0
+}
+.gh-card .avatar {
+    width:48px;
+    height:48px;
+    border-radius:50%;
+    flex:none;
+    display:block
+}
+.gh-card .line1 {
+    font-size:15px;
+    line-height:1.6;
+    color:#333
+}
+.gh-card .line1 .name {
+    font-weight:600;
+    color:#333;
+    text-decoration:none
+}
+.gh-card .line1 .name:hover {
+    text-decoration:underline
+}
+.gh-card .line1 .handle {
+    color:#999
+}
+.gh-card .line2 {
+    font-size:14px;
+    line-height:1.6;
+    color:#999
+}
+.gh-card .line2 a {
+    color:#999;
+    text-decoration:none
+}
+.gh-card .line2 a:hover,
+.gh-card .line2 .gh-link {
+    color:#2e8b57;
+    text-decoration:underline
+}
+
 @media only screen and (min-width: 900px) {
     .content {
         padding-top:0;
